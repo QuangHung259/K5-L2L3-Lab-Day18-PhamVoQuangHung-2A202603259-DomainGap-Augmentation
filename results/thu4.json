@@ -1,0 +1,81 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu2, chỉ bật mosaic để model thấy nhiều vật nhỏ hơn trong mỗi ảnh, kỳ vọng tăng AP50 person.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 78,
+  "labels": "7939f44756e9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 5,
+        "fp": 10,
+        "ap50": 37.9,
+        "recall": 23.8,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 101,
+        "tp": 61,
+        "fp": 13,
+        "ap50": 74.1,
+        "recall": 60.4,
+        "precision": 82.4
+      },
+      "all": {
+        "support": 122,
+        "tp": 66,
+        "fp": 23,
+        "ap50": 56.0,
+        "recall": 54.1,
+        "precision": 74.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}
